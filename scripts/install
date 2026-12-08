@@ -97,7 +97,7 @@ $wpcli_alias plugin install wp-fail2ban-redux
 #=================================================
 ynh_script_progression "Configuring language..."
 
-$wpcli_alias core language install $language
+$wpcli_alias language core install $language
 $wpcli_alias site switch-language $language
 
 #=================================================

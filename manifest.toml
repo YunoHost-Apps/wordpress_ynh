@@ -5,7 +5,7 @@ name = "WordPress"
 description.en = "Create a beautiful blog or website easily"
 description.fr = "Logiciel de création de blog ou de site Web"
 
-version = "7.1.3~ynh1"
+version = "7.2~ynh1"
 
 maintainers = ["kay0u"]
 
